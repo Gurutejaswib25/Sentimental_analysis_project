@@ -24,3 +24,41 @@ An interactive Streamlit application that performs sentiment classification and 
 1. Install the required packages:
    ```bash
    pip install streamlit pandas plotly seaborn matplotlib nltk scikit-learn
+   ## UML Diagrams
+
+### System Architecture
+![System Architecture](SystemArchitecture.png)
+
+### Use Case Diagram
+![Use Case Diagram](Usecase%20diagram.png)
+
+### Activity Diagram
+![Activity Diagram](Activity%20Diagram.png)
+
+### Sequence Diagram
+![Sequence Diagram](Sequence%20Diagram%20(2).png)
+
+### Class Diagram
+![Class Diagram](Class%20Diagram.png)
+
+### Entity Diagram
+![Entity Diagram](Entity%20Diagram.png)
+
+---
+
+## Output Screenshots
+
+### Data Visualization
+![Visualization](Visualisation.jpeg)
+
+### Classification Report & Metrics
+![Classification Report](classification_report.jpeg)
+
+### Positive Sentiment Prediction
+![Positive Prediction](Positive.jpeg)
+
+### Negative Sentiment Prediction
+![Negative Prediction](Negative.jpeg)
+
+### Live Prediction Interface
+![Neutral Prediction](live_pre.jpeg)
